@@ -1,4 +1,4 @@
-# Canonical Substrate Engine (CSE) v2.0
+# Canonical Substrate Engine (CSE) v2.1
 
 A deterministic closed-loop logic model with a 2^32 cycle, and an executable Python engine.
 
@@ -12,7 +12,7 @@ CSE is a logic model written in three chained sections: **substrate** (counts on
 
 | File | Version | What it is |
 |---|---|---|
-| `CSE_MODEL.txt` | v2.0 | The model: three sections, Nests 0 to 13, Blocks A to D. Adds the triadic execution primitive (Rule 1a) and the three triadic systems. Also usable as a prompt. |
+| `CSE_MODEL.txt` | v2.1 | The model: three sections, Nests 0 to 13, Blocks A to D. Adds the triadic execution primitive (Rule 1a) and the three triadic systems. Also usable as a prompt. |
 | `cse_engine.py` | v2.0 | The model in executable form. Standard library only. |
 | `cse_ai_example.py` | v1.9 | How to wire the engine into an AI system. Not yet updated to v2.0. |
 | `counter_test.c` | v1.9 | A real 32-bit counter, run through one full loop. Not yet updated to v2.0. |
