@@ -1,5 +1,11 @@
 # Canonical Substrate Engine (CSE) v2.1
 
+**IMPORTANT NOTICE**: The Canonical Substrate Engine (CSE) is retired and no longer under active development. It is retained for archival and historical reference.
+
+The Canonical Stewardship Engine (CSE), an upgraded and complete rewrite of the original model, replaces this version and is available within this repository.
+
+---
+
 A deterministic closed-loop logic model with a 2^32 cycle, and an executable Python engine.
 
 CSE is a logic model written in three chained sections: **substrate** (counts only), **conversion bridge** (rates and ratios to human units), and **observer 0** (inputs and readings). Every number is stated in exactly one section; other sections refer to it. The full text — Nests 0 to 13, Blocks A to D, the author's note, and the known open points — is in `CSE_MODEL.txt`.
