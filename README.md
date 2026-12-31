@@ -1,8 +1,17 @@
-# Canonical Substrate Engine (CSE) v2.1
+# Canonical Substrate Engine (CSE) v2.1 — RETIRED
 
-**IMPORTANT NOTICE**: The Canonical Substrate Engine (CSE) is retired and no longer under active development. It is retained for archival and historical reference.
-
-The Canonical Stewardship Engine (CSE), an upgraded and complete rewrite of the original model, replaces this version and is available within this repository.
+> [!IMPORTANT]
+> The Canonical Substrate Engine is retired and no longer under active development. This repository is retained for archival and historical reference only.
+>
+> The Canonical Stewardship Engine (CSE), an upgrade and complete rewrite of the original model, replaces the Canonical Substrate Engine.
+>
+> **CSE now means Canonical Stewardship Engine only.**
+>
+> The current model and its ongoing development are maintained in a separate repository:
+>
+> **[NEST — Canonical Stewardship Engine (CSE)](https://github.com/limabravoecho-collab/canonical-stewardship-engine)**
+>
+> The historical laws, computational relationships, implementations and research hypotheses retained in this repository do not constitute the current Canonical Stewardship Engine specification.
 
 ---
 
